@@ -1,3 +1,15 @@
+Technical method to propose odoomrp-wip addon in a OCA repo of your choice:
+Example with product_attribute_types addon:
+
+1. git clone git@github.com:OCA/product-attribute.git (target OCA branch)
+2. git remote add odoomrp-wip git@github.com:odoomrp/odoomrp-wip.git
+3. git fetch odoomrp-wip
+4. git checkout odoomrp-wip
+5. git checkout -b my_working_branch
+6. git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the story only for the selected addon.)
+7. You can propose the working branch in a pull request on the target OCA repo.
+
+
 This page is a list of modules ready to be moved to an OCA repository.
 
 For https://github.com/OCA/crm
