@@ -6,7 +6,7 @@ Example with product_attribute_types addon:
 3. git fetch odoomrp-wip
 4. git checkout odoomrp-wip
 5. git checkout -b my_working_branch
-6. git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the story only for the selected addon.)
+6. git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the history only for the selected addon.)
 7. You can propose the working branch in a pull request on the target OCA repo.
 
 
