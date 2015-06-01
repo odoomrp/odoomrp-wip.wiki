@@ -7,7 +7,7 @@ Example with product_attribute_types addon:
 4. git checkout odoomrp-wip
 5. git checkout -b my_working_branch
 6. git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the history only for the selected addon.)
-7. Merge this new branch into your OCA repo fork and propose the PR.
+7. Push this new branch into your OCA repo fork and propose the PR.
 
 
 This page is a list of modules ready to be moved to an OCA repository.
@@ -91,7 +91,7 @@ For https://github.com/OCA/manufacture
 - [ ]  procurements_plan
 
 For https://github.com/OCA/product-attribute
-- [ ]  product_attribute_types by @rdeheele
+- [ ]  product_attribute_types by @rdeheele in https://github.com/OCA/product-attribute/pull/74
 - [ ]  product_attribute_types_views by @rdeheele
 - [ ]  product_attribute_value_combination_conditions
 - [ ]  product_attribute_views by @rdeheele
