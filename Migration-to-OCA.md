@@ -1,31 +1,5 @@
 This page is a list of modules ready to be moved to an OCA repository.
 
-For https://github.com/OCA/manufacture
-- [ ] mrp_bom_through_attributes
-- [ ] mrp_product_variants
-- [ ] mrp_product_variants_operations
-- [ ] mrp_product_variants_types
-
-For https://github.com/OCA/product-attribute
-- [ ] product_attribute_types
-- [ ] product_attribute_types_views
-- [ ] product_attribute_views
-- [ ] product_packaging_through_attributes
-- [ ] product_variant_default_code
-- [ ] product_variants_no_automatic_creation
-- [ ] product_variants_types
-
-For https://github.com/OCA/purchase-workflow
-- [ ] purchase_product_variants
-
-For https://github.com/OCA/sale-workflow
-- [ ] sale_order_recalculate_prices_variants
-- [ ] sale_packaging_info_product_variants
-- [ ] sale_product_variants
-- [ ] sale_product_variants_types
-
-----------------
-
 For https://github.com/OCA/crm
 - [ ]  crm_claim_code
 - [ ]  crm_claim_corrective
@@ -45,7 +19,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_bom_note
 - [ ]  mrp_bom_notes
 - [ ]  mrp_bom_state
-- [ ]  mrp_bom_through_attributes
+- [ ]  mrp_bom_through_attributes by @rdeheele
 - [ ]  mrp_bom_version
 - [ ]  mrp_byproduct_operations
 - [ ]  mrp_dump
@@ -76,9 +50,9 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_production_real_costs
 - [ ]  mrp_production_sale_info
 - [ ]  mrp_production_traceability
-- [ ]  mrp_product_variants
-- [ ]  mrp_product_variants_operations
-- [ ]  mrp_product_variants_types
+- [ ]  mrp_product_variants by @rdeheele
+- [ ]  mrp_product_variants_operations by @rdeheele
+- [ ]  mrp_product_variants_types by @rdeheele
 - [ ]  mrp_project_link
 - [ ]  mrp_repair_analytic
 - [ ]  mrp_stock_info
@@ -105,16 +79,16 @@ For https://github.com/OCA/manufacture
 - [ ]  procurements_plan
 
 For https://github.com/OCA/product-attribute
-- [ ]  product_attribute_types
-- [ ]  product_attribute_types_views
+- [ ]  product_attribute_types by @rdeheele
+- [ ]  product_attribute_types_views by @rdeheele
 - [ ]  product_attribute_value_combination_conditions
-- [ ]  product_attribute_views
+- [ ]  product_attribute_views by @rdeheele
 - [ ]  product_category_in_header
 - [ ]  product_expiry_ext
 - [ ]  product_last_mrp_info
 - [ ]  product_last_price_info
 - [ ]  product_packaging_number
-- [ ]  product_packaging_through_attributes
+- [ ]  product_packaging_through_attributes by @rdeheele
 - [ ]  product_packaging_views
 - [ ]  product_price_history Camptocamp,OdooMRP team
 - [ ]  product_pricelist_import
@@ -128,9 +102,9 @@ For https://github.com/OCA/product-attribute
 - [ ]  product_template_reassign
 - [ ]  product_type
 - [ ]  product_uom_change_fix
-- [ ]  product_variant_default_code,Shine IT(http://www.openerp.cn)
-- [ ]  product_variants_no_automatic_creation
-- [ ]  product_variants_types
+- [ ]  product_variant_default_code,Shine IT(http://www.openerp.cn) by @rdeheele
+- [ ]  product_variants_no_automatic_creation by @rdeheele
+- [ ]  product_variants_types by @rdeheele
 
 For https://github.com/OCA/purchase-workflow
 - [ ]  purchase_homologation
@@ -149,7 +123,7 @@ For https://github.com/OCA/purchase-workflow
 - [ ]  purchase_product_menu
 - [ ]  purchase_product_price_history
 - [ ]  purchase_product_supplierinfo
-- [ ]  purchase_product_variants
+- [ ]  purchase_product_variants by @rdeheele
 - [ ]  purchase_requisition_display_order_line
 - [ ]  purchase_requisition_order_generator
 - [ ]  purchase_secondary_unit
@@ -180,14 +154,14 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_order_line_form_button
 - [ ]  sale_order_line_view
 - [ ]  sale_order_recalculate_prices
-- [ ]  sale_order_recalculate_prices_variants
+- [ ]  sale_order_recalculate_prices_variants by @rdeheele
 - [ ]  sale_order_taxes
 - [ ]  sale_order_type
 - [ ]  sale_packaging_info
-- [ ]  sale_packaging_info_product_variants
+- [ ]  sale_packaging_info_product_variants by @rdeheele
 - [ ]  sale_pricelist_rules
-- [ ]  sale_product_variants
-- [ ]  sale_product_variants_types
+- [ ]  sale_product_variants by @rdeheele
+- [ ]  sale_product_variants_types by @rdeheele
 - [ ]  sale_proforma_report
 - [ ]  sale_stock_quant_shortcut
 - [ ]  sale_taxes_breakdown
