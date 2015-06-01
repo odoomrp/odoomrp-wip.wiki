@@ -65,7 +65,7 @@ For https://github.com/OCA/partner-contact
 - [ ]  partner_address_type_default
 - [ ]  partner_control_fields_view
 - [ ]  partner_group
-- [ ]  partner_risk_insurance,Factor Libre S.L,NaN·tic
+- [ ]  partner_risk_insurance
 
 For https://github.com/OCA/manufacture
 - [ ]  procurement_manager
@@ -90,7 +90,7 @@ For https://github.com/OCA/product-attribute
 - [ ]  product_packaging_number
 - [ ]  product_packaging_through_attributes by @rdeheele
 - [ ]  product_packaging_views
-- [ ]  product_price_history Camptocamp,OdooMRP team
+- [ ]  product_price_history
 - [ ]  product_pricelist_import
 - [ ]  product_pricelist_partnerinfo
 - [ ]  product_pricelist_rules
@@ -102,13 +102,13 @@ For https://github.com/OCA/product-attribute
 - [ ]  product_template_reassign
 - [ ]  product_type
 - [ ]  product_uom_change_fix
-- [ ]  product_variant_default_code,Shine IT(http://www.openerp.cn) by @rdeheele
+- [ ]  product_variant_default_code by @rdeheele
 - [ ]  product_variants_no_automatic_creation by @rdeheele
 - [ ]  product_variants_types by @rdeheele
 
 For https://github.com/OCA/purchase-workflow
 - [ ]  purchase_homologation
-- [ ]  purchase_landed_cost,Joaquín Gutierrez
+- [ ]  purchase_landed_cost
 - [ ]  purchase_last_price_info
 - [ ]  purchase_mrp_project_link
 - [ ]  purchase_order_allowed_product
