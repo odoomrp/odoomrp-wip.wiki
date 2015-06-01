@@ -40,18 +40,17 @@ For https://github.com/OCA/sale-workflow
 ----------------
 ANA:
 This is the FULL list of odoomrp modules (wip and utils repositories), including the contributors we had in several of them
-
 	Nombre técnico 	Autor 
--[ ]	account_invoice_line_stock_move_info	OdooMRP team 
--[ ]	account_invoice_line_wave_info	OdooMRP team 
--[ ]	account_treasury_forecast	OdooMRP team 
--[ ]	account_treasury_forecast_banking	OdooMRP team 
--[ ]	account_treasury_forecast_cashflow	OdooMRP team 
--[ ]	account_treasury_forecast_cashflow_banking	OdooMRP team 
--[ ]	base_partner_references	OdooMRP team 
--[ ]	base_report_auto_create_qweb	OdooMRP team 
--[ ]	crm_claim_code	OdooMRP team 
--[ ]	crm_claim_corrective	OdooMRP team 
+-[ ]	account_invoice_line_stock_move_info	OdooMRP team
+-[ ]	account_invoice_line_wave_info	OdooMRP team
+-[ ]	account_treasury_forecast	OdooMRP team
+-[ ]	account_treasury_forecast_banking	OdooMRP team
+-[ ]	account_treasury_forecast_cashflow	OdooMRP team
+-[ ]	account_treasury_forecast_cashflow_banking	OdooMRP team
+-[ ]	base_partner_references	OdooMRP team
+-[ ]	base_report_auto_create_qweb	OdooMRP team
+-[ ]	crm_claim_code	OdooMRP team
+-[ ]	crm_claim_corrective	OdooMRP team
 -[ ]	crm_claim_extra_ref	OdooMRP team
 -[ ]	crm_claim_links	OdooMRP team
 -[ ]	crm_claim_ref_search	OdooMRP team
@@ -241,7 +240,3 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 -[ ]	stock_warehouse_orderpoint_stock_info	OdooMRP team
 -[ ]	task_delegation_wizard	OdooMRP team
 -[ ]	warning_log	OdooMRP team
-
-
-
-
