@@ -1,15 +1,5 @@
 This page is a list of modules ready to be moved to an OCA repository.
 
-# Ready to be moved
-
-- [ ] product_attribute_types in https://github.com/OCA/product-attribute by @rdeheele in #
-
-# Not yet, wip
-
-I suggest to sort addons by themes when it's possible:
-
-On attributes/variants theme:
-
 For https://github.com/OCA/manufacture
 - [ ] mrp_bom_through_attributes
 - [ ] mrp_product_variants
@@ -34,12 +24,7 @@ For https://github.com/OCA/sale-workflow
 - [ ] sale_product_variants
 - [ ] sale_product_variants_types
 
-
-
-
 ----------------
-ANA:
-This is the FULL list of odoomrp modules (wip and utils repositories), including the contributors we had in several of them
 
 - [ ]  account_invoice_line_stock_move_info **OdooMRP team**
 - [ ]  account_invoice_line_wave_info OdooMRP team
@@ -49,6 +34,8 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  account_treasury_forecast_cashflow_banking OdooMRP team
 - [ ]  base_partner_references OdooMRP team
 - [ ]  base_report_auto_create_qweb OdooMRP team
+
+For https://github.com/OCA/crm
 - [ ]  crm_claim_code OdooMRP team
 - [ ]  crm_claim_corrective OdooMRP team
 - [ ]  crm_claim_extra_ref OdooMRP team
@@ -56,9 +43,13 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  crm_claim_ref_search OdooMRP team
 - [ ]  crm_claim_sequence OdooMRP team
 - [ ]  crm_lead_marketing_info OdooMRP team
+
+
 - [ ]  delivery_partner_properties OdooMRP team
 - [ ]  disna_mrp_labelling_control OdooMRP team
 - [ ]  l10n_eu_product_adr_report OdooMRP team
+
+For https://github.com/OCA/crm
 - [ ]  machine_manager OdooMRP team
 - [ ]  machine_purchase OdooMRP team
 - [ ]  machine_purchase_asset OdooMRP team
@@ -109,11 +100,17 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  mrp_stock_quant_shortcut OdooMRP team
 - [ ]  mrp_subcontracting OdooMRP team
 - [ ]  mrp_wizard_filter_task OdooMRP team
+
+For https://github.com/OCA/partner-contact
 - [ ]  partner_address_type_default OdooMRP team
 - [ ]  partner_control_fields_view OdooMRP team
 - [ ]  partner_group OdooMRP team
 - [ ]  partner_risk_insurance OdooMRP team,Factor Libre S.L,NaN·tic
+
 - [ ]  plan_reactores OdooMRP Team
+
+
+For https://github.com/OCA/manufacture
 - [ ]  procurement_manager OdooMRP team
 - [ ]  procurement_mrp_no_confirm OdooMRP team
 - [ ]  procurement_orderpoint_no_confirm OdooMRP team
@@ -123,6 +120,9 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  procurement_purchase_forecast OdooMRP team
 - [ ]  procurement_sale_forecast OdooMRP team
 - [ ]  procurements_plan OdooMRP team
+
+
+For https://github.com/OCA/product-attribute
 - [ ]  product_attribute_types OdooMRP team
 - [ ]  product_attribute_types_views OdooMRP team
 - [ ]  product_attribute_value_combination_conditions OdooMRP team
@@ -149,8 +149,12 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  product_variant_default_code OdooMRP team,Shine IT(http://www.openerp.cn)
 - [ ]  product_variants_no_automatic_creation OdooMRP team
 - [ ]  product_variants_types OdooMRP team
+
 - [ ]  project_partner_event_registration OdooMRP team
 - [ ]  project_task_code OdooMRP team
+
+
+For https://github.com/OCA/purchase-workflow
 - [ ]  purchase_homologation OdooMRP team
 - [ ]  purchase_landed_cost OdooMRP team,Joaquín Gutierrez
 - [ ]  purchase_last_price_info OdooMRP team
@@ -172,6 +176,8 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  purchase_requisition_order_generator OdooMRP team
 - [ ]  purchase_secondary_unit OdooMRP team
 - [ ]  purchase_stock_quant_shortcut OdooMRP team
+
+For https://github.com/OCA/manufacture
 - [ ]  quality_control OdooMRP team
 - [ ]  quality_control_between_dates OdooMRP team
 - [ ]  quality_control_claim OdooMRP team
@@ -182,7 +188,10 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  quality_control_samples OdooMRP team
 - [ ]  quality_control_stock OdooMRP team
 - [ ]  quality_control_tolerance OdooMRP team
+
 - [ ]  raw_material_components OdooMRP team
+
+For https://github.com/OCA/sale-workflow
 - [ ]  sale_delivery_date OdooMRP team
 - [ ]  sale_documents_comments OdooMRP team
 - [ ]  sale_invoice_group OdooMRP team
@@ -207,6 +216,8 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  sale_stock_quant_shortcut OdooMRP team
 - [ ]  sale_taxes_breakdown OdooMRP team
 - [ ]  sale_uos_price OdooMRP team
+
+For https://github.com/OCA/stock
 - [ ]  stock_disable_force_availability_button OdooMRP team
 - [ ]  stock_inventory_import OdooMRP team
 - [ ]  stock_inventory_preparation_filters OdooMRP team
@@ -238,5 +249,9 @@ This is the FULL list of odoomrp modules (wip and utils repositories), including
 - [ ]  stock_quant_stock_info OdooMRP team
 - [ ]  stock_visible_cost OdooMRP team
 - [ ]  stock_warehouse_orderpoint_stock_info OdooMRP team
+
+For https://github.com/OCA/project
 - [ ]  task_delegation_wizard OdooMRP team
+
+
 - [ ]  warning_log OdooMRP team
