@@ -41,9 +41,9 @@ For https://github.com/OCA/sale-workflow
 ANA:
 This is the FULL list of odoomrp modules (wip and utils repositories), including the contributors we had in several of them
 	Nombre técnico 	Autor 
--[ ]	account_invoice_line_stock_move_info	OdooMRP team
--[ ]	account_invoice_line_wave_info	OdooMRP team
--[ ]	account_treasury_forecast	OdooMRP team
+-[ ] account_invoice_line_stock_move_info	OdooMRP team
+-[ ] account_invoice_line_wave_info	OdooMRP team
+-[ ] account_treasury_forecast	OdooMRP team
 -[ ]	account_treasury_forecast_banking	OdooMRP team
 -[ ]	account_treasury_forecast_cashflow	OdooMRP team
 -[ ]	account_treasury_forecast_cashflow_banking	OdooMRP team
