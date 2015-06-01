@@ -172,7 +172,7 @@ For https://github.com/OCA/project-service
 
 # To be sorted
 
-- [ ]  account_invoice_line_stock_move_info OdooMRP team
+- [ ]  account_invoice_line_stock_move_info
 - [ ]  account_invoice_line_wave_info
 - [ ]  account_treasury_forecast
 - [ ]  account_treasury_forecast_banking
