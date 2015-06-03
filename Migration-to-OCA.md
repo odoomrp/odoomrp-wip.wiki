@@ -15,7 +15,7 @@ Example with product_attribute_types addon:
 This page is a list of modules ready to be moved to an OCA repository.
 
 For https://github.com/OCA/crm
-- [ ]  crm_claim_code
+- [ ]  crm_claim_code *available at https://github.com/avanzosc/odoo-addons*
 - [ ]  crm_claim_corrective
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
@@ -51,7 +51,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_packaging_project_link
 - [ ]  mrp_packaging_quant_manual_assign
 - [ ]  mrp_partner_note
-- [ ]  mrp_procurements_plan
+- mrp_procurements_plan *renamed to procurement_plan_mrp*
 - [ ]  mrp_production_add_middle_stuff
 - [ ]  mrp_production_add_middle_stuff_lot
 - [ ]  mrp_production_add_middle_stuff_operations
@@ -182,7 +182,7 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_uos_price
 
 For https://github.com/OCA/project-service
-- [ ]  task_delegation_wizard
+- [ ]  task_delegation_wizard *available at https://github.com/avanzosc/odoo-addons*
 
 # To be sorted
 
@@ -196,8 +196,8 @@ For https://github.com/OCA/project-service
 - [ ]  base_report_auto_create_qweb
 - [ ]  delivery_partner_properties
 - [ ]  l10n_eu_product_adr_report
-- [ ]  project_partner_event_registration
-- [ ]  project_task_code
+- [ ]  project_partner_event_registration *available at https://github.com/avanzosc/odoo-addons*
+- [ ]  project_task_code *available at https://github.com/avanzosc/odoo-addons*
 - [ ]  raw_material_components
 - [ ]  stock_disable_force_availability_button
 - [ ]  stock_inventory_import
@@ -227,6 +227,6 @@ For https://github.com/OCA/project-service
 - [ ]  stock_quant_reservation_status
 - [ ]  stock_quants_shortcuts
 - [ ]  stock_quant_stock_info
-- [ ]  stock_visible_cost
+- [ ]  stock_visible_cost *available at https://github.com/avanzosc/odoo-addons*
 - [ ]  stock_warehouse_orderpoint_stock_info
 - [ ]  warning_log
