@@ -93,7 +93,7 @@ For https://github.com/OCA/manufacture
 - [ ]  procurements_plan
 
 For https://github.com/OCA/product-attribute
-- [ ]  product_attribute_types by @rdeheele in https://github.com/OCA/product-attribute/pull/74
+- [ ]  product_attribute_types by @rdeheele in https://github.com/OCA/product-attribute/pull/75
 - [ ]  product_attribute_types_views by @rdeheele
 - [ ]  product_attribute_value_combination_conditions
 - [ ]  product_attribute_views by @rdeheele
