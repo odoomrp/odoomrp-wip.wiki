@@ -20,7 +20,7 @@ For https://github.com/OCA/crm
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
 - [ ]  crm_claim_ref_search
-- [ ]  crm_claim_sequence
+- [x]  crm_claim_sequence *renamed to crm_claim_code*
 - [ ]  crm_lead_marketing_info
 
 For https://github.com/OCA/manufacture
