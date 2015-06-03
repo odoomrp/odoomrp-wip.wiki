@@ -2,7 +2,7 @@ Technical method to propose odoomrp-wip addon in a OCA repo of your choice:
 Example with product_attribute_types addon:
 
 1. git clone git@github.com:OCA/product-attribute.git (target OCA branch)
-2. git remote add odoomrp-wip git@github.com:odoomrp/odoomrp-wip.git
+2. cd product-attribute & git remote add odoomrp-wip git@github.com:odoomrp/odoomrp-wip.git
 3. git fetch odoomrp-wip
 4. git checkout odoomrp-wip
 5. git checkout -b my_working_branch
