@@ -20,7 +20,7 @@ For https://github.com/OCA/crm
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
 - [ ]  crm_claim_ref_search
-- [x]  crm_claim_sequence *renamed to crm_claim_code*
+- crm_claim_sequence *renamed to crm_claim_code*
 - [ ]  crm_lead_marketing_info
 
 For https://github.com/OCA/manufacture
@@ -31,8 +31,8 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_bom_catch_product_code
 - [ ]  mrp_bom_component_change
 - [ ]  mrp_bom_note
-- [ ]  mrp_bom_notes
-- [ ]  mrp_bom_state
+- mrp_bom_notes *renamed to mrp_bom_note*
+- mrp_bom_state *renamed to mrp_bom_version*
 - [ ]  mrp_bom_through_attributes by @rdeheele
 - [ ]  mrp_bom_version
 - [ ]  mrp_byproduct_operations
@@ -90,7 +90,7 @@ For https://github.com/OCA/manufacture
 - [ ]  procurement_plan_project
 - [ ]  procurement_purchase_forecast
 - [ ]  procurement_sale_forecast
-- [ ]  procurements_plan
+- procurements_plan *renamed to procurement_plan*
 
 For https://github.com/OCA/product-attribute
 - [ ]  product_attribute_types by @rdeheele in https://github.com/OCA/product-attribute/pull/75
