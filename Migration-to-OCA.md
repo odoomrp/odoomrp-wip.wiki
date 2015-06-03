@@ -36,7 +36,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_bom_through_attributes by @rdeheele
 - [ ]  mrp_bom_version
 - [ ]  mrp_byproduct_operations
-- [ ]  mrp_dump
+- mrp_dump *renamed to mrp_packaging*
 - [ ]  mrp_final_product_lot
 - [ ]  mrp_lock_lot
 - [ ]  mrp_lot_reserve
