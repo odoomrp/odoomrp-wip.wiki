@@ -6,7 +6,7 @@ git clone git@github.com:OCA/product-attribute.git (target OCA branch)
 cd product-attribute
 git remote add odoomrp-wip git@github.com:odoomrp/odoomrp-wip.git
 git fetch odoomrp-wip
-git checkout odoomrp-wip
+git checkout odoomrp-wip/8.0
 git checkout -b my_working_branch
 git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the history only for the selected addon.)
 git filter-branch -f --tree-filter 'mkdir -v product_attribute_types ; git mv -k * product_attribute_types' HEAD
