@@ -1,15 +1,18 @@
 Technical method to propose odoomrp-wip addon in a OCA repo of your choice:
 Example with product_attribute_types addon:
 
-1. git clone git@github.com:OCA/product-attribute.git (target OCA branch)
-2. cd product-attribute & git remote add odoomrp-wip git@github.com:odoomrp/odoomrp-wip.git
-3. git fetch odoomrp-wip
-4. git checkout odoomrp-wip
-5. git checkout -b my_working_branch
-6. git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the history only for the selected addon.)
-7. git filter-branch -f --tree-filter 'mkdir -v product_attribute_types ; git mv -k * product_attribute_types' HEAD
-8. git rebase 8.0
-9. Push this new branch into your OCA repo fork and propose the PR.
+<pre>
+git clone git@github.com:OCA/product-attribute.git (target OCA branch)
+cd product-attribute
+git remote add odoomrp-wip git@github.com:odoomrp/odoomrp-wip.git
+git fetch odoomrp-wip
+git checkout odoomrp-wip
+git checkout -b my_working_branch
+git filter-branch --subdirectory-filter product_attribute-types (This last step keeps and rewrites the history only for the selected addon.)
+git filter-branch -f --tree-filter 'mkdir -v product_attribute_types ; git mv -k * product_attribute_types' HEAD
+git rebase 8.0
+</pre>
+Push this new branch into your OCA repo fork and propose the PR.
 
 
 This page is a list of modules ready to be moved to an OCA repository.
