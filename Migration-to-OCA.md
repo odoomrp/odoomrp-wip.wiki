@@ -27,7 +27,7 @@ For https://github.com/OCA/crm
 - [ ]  crm_lead_marketing_info
 
 For https://github.com/OCA/manufacture
-- [ ]  machine_manager
+-  machine_manager [OCA PR](https://github.com/OCA/manufacture/pull/31)
 - [ ]  machine_purchase
 - [ ]  machine_purchase_asset
 - [ ]  mrp_bom_by_percentage
