@@ -18,7 +18,7 @@ Push this new branch into your OCA repo fork and propose the PR.
 This page is a list of modules ready to be moved to an OCA repository.
 
 For https://github.com/OCA/crm
-- crm_claim_code [OCA PR](https://github.com/OCA/crm/pull/30)*available at https://github.com/avanzosc/odoo-addons*
+- crm_claim_code [OCA PR](https://github.com/OCA/crm/pull/30) *available at https://github.com/avanzosc/odoo-addons*
 - [ ]  crm_claim_corrective
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
@@ -96,7 +96,7 @@ For https://github.com/OCA/manufacture
 - procurements_plan *renamed to procurement_plan*
 
 For https://github.com/OCA/product-attribute
-- [ ]  product_attribute_types by @rdeheele in https://github.com/OCA/product-attribute/pull/75
+- [ ]  product_attribute_types [OCA PR](https://github.com/OCA/product-attribute/pull/75) by @rdeheele
 - [ ]  product_attribute_types_views by @rdeheele
 - [ ]  product_attribute_value_combination_conditions
 - [ ]  product_attribute_views by @rdeheele
@@ -173,7 +173,7 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_order_recalculate_prices
 - [ ]  sale_order_recalculate_prices_variants by @rdeheele
 - [ ]  sale_order_taxes
-- [ ]  sale_order_type (PR = https://github.com/OCA/sale-workflow/pull/166)
+- [ ]  sale_order_type [OCA PR](https://github.com/OCA/sale-workflow/pull/166) by @oihane
 - [ ]  sale_packaging_info
 - [ ]  sale_packaging_info_product_variants by @rdeheele
 - [ ]  sale_pricelist_rules
