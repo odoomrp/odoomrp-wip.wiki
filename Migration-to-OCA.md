@@ -18,7 +18,7 @@ Push this new branch into your OCA repo fork and propose the PR.
 This page is a list of modules ready to be moved to an OCA repository.
 
 For https://github.com/OCA/crm
-- crm_claim_code [OCA PR](https://github.com/OCA/crm/pull/30) *available at https://github.com/avanzosc/odoo-addons*
+- [x] crm_claim_code [OCA PR](https://github.com/OCA/crm/pull/30) *available at https://github.com/avanzosc/odoo-addons*
 - [ ]  crm_claim_corrective
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
@@ -27,13 +27,13 @@ For https://github.com/OCA/crm
 - [ ]  crm_lead_marketing_info
 
 For https://github.com/OCA/manufacture
--  machine_manager [OCA PR](https://github.com/OCA/manufacture/pull/31)
+- [x] machine_manager [OCA PR](https://github.com/OCA/manufacture/pull/31)
 - [ ]  machine_purchase
 - [ ]  machine_purchase_asset
 - [ ]  mrp_bom_by_percentage
 - [ ]  mrp_bom_catch_product_code
 - [ ]  mrp_bom_component_change
-- mrp_bom_note [OCA PR](https://github.com/OCA/manufacture/pull/33)
+- [x] mrp_bom_note [OCA PR](https://github.com/OCA/manufacture/pull/33)
 - mrp_bom_notes *renamed to mrp_bom_note*
 - mrp_bom_state *renamed to mrp_bom_version*
 - [ ]  mrp_bom_through_attributes by @rdeheele
@@ -60,7 +60,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_production_add_middle_stuff_operations
 - [ ]  mrp_production_capacity
 - [ ]  mrp_production_editable_scheduled_products
-- [ ]  mrp_production_note [OCA PR](https://github.com/OCA/manufacture/pull/34)
+- [x]  mrp_production_note [OCA PR](https://github.com/OCA/manufacture/pull/34)
 - mrp_production_notes *renamed to mrp_production_note*
 - [ ]  mrp_production_project_estimated_cost
 - [ ]  mrp_production_quant_report
@@ -96,7 +96,7 @@ For https://github.com/OCA/manufacture
 - procurements_plan *renamed to procurement_plan*
 
 For https://github.com/OCA/product-attribute
-- [ ]  product_attribute_types [OCA PR](https://github.com/OCA/product-attribute/pull/75) by @rdeheele
+- [x]  product_attribute_types [OCA PR](https://github.com/OCA/product-attribute/pull/75) by @rdeheele
 - [ ]  product_attribute_types_views by @rdeheele
 - [ ]  product_attribute_value_combination_conditions
 - [ ]  product_attribute_views by @rdeheele
@@ -162,7 +162,7 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_delivery_date
 - [ ]  sale_documents_comments
 - [ ]  sale_invoice_group
-- [ ]  sale_last_price_info
+- [x]  sale_last_price_info [OCA PR](https://github.com/OCA/sale-workflow/pull/169)
 - [ ]  sale_mrp_project_link
 - [ ]  sale_order_allowed_product
 - [ ]  sale_order_allowed_product_template
