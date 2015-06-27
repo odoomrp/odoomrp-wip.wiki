@@ -187,6 +187,9 @@ For https://github.com/OCA/sale-workflow
 For https://github.com/OCA/project-service
 - [ ]  task_delegation_wizard *available at https://github.com/avanzosc/odoo-addons*
 
+For https://github.com/OCA/stock-logistics-warehouse
+- [ ]  stock_inventory_preparation_filters [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/58)
+
 # To be sorted
 
 - [ ]  account_invoice_line_stock_move_info
@@ -204,7 +207,6 @@ For https://github.com/OCA/project-service
 - [ ]  raw_material_components
 - [ ]  stock_disable_force_availability_button
 - [ ]  stock_inventory_import
-- [ ]  stock_inventory_preparation_filters
 - [ ]  stock_invoicing_type
 - [ ]  stock_lot_note
 - [ ]  stock_move_check_availability
