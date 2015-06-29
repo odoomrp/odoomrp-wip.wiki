@@ -189,6 +189,7 @@ For https://github.com/OCA/project-service
 
 For https://github.com/OCA/stock-logistics-warehouse
 - [ ]  stock_inventory_preparation_filters [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/58)
+- [ ]  stock _inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
 
 # To be sorted
 
@@ -206,7 +207,6 @@ For https://github.com/OCA/stock-logistics-warehouse
 - [ ]  project_task_code *available at https://github.com/avanzosc/odoo-addons*
 - [ ]  raw_material_components
 - [ ]  stock_disable_force_availability_button
-- [ ]  stock_inventory_import
 - [ ]  stock_invoicing_type
 - [ ]  stock_lot_note
 - [ ]  stock_move_check_availability
