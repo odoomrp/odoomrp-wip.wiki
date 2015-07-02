@@ -33,7 +33,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_bom_by_percentage
 - [ ]  mrp_bom_catch_product_code
 - [ ]  mrp_bom_component_change
-- [x] mrp_bom_note [OCA PR](https://github.com/OCA/manufacture/pull/33)
+- [x] **mrp_bom_note** Available at [OCA](https://github.com/OCA/manufacture/)
 - mrp_bom_notes *renamed to mrp_bom_note*
 - mrp_bom_state *renamed to mrp_bom_version*
 - [ ]  mrp_bom_through_attributes by @rdeheele
