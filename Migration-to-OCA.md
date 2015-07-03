@@ -23,7 +23,6 @@ For https://github.com/OCA/crm
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
 - [ ]  crm_claim_ref_search
-- crm_claim_sequence *renamed to crm_claim_code*
 - [ ]  crm_lead_marketing_info
 
 For https://github.com/OCA/manufacture
@@ -34,12 +33,9 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_bom_catch_product_code
 - [ ]  mrp_bom_component_change
 - [x] **mrp_bom_note** Available at [OCA](https://github.com/OCA/manufacture/)
-- mrp_bom_notes *renamed to mrp_bom_note*
-- mrp_bom_state *renamed to mrp_bom_version*
 - [ ]  mrp_bom_through_attributes by @rdeheele
 - [ ]  mrp_bom_version
 - [ ]  mrp_byproduct_operations
-- mrp_dump *renamed to mrp_packaging*
 - [ ]  mrp_final_product_lot
 - [ ]  mrp_lock_lot
 - [ ]  mrp_lot_reserve
@@ -54,14 +50,12 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_packaging_project_link
 - [ ]  mrp_packaging_quant_manual_assign
 - [ ]  mrp_partner_note
-- mrp_procurements_plan *renamed to procurement_plan_mrp*
 - [ ]  mrp_production_add_middle_stuff
 - [ ]  mrp_production_add_middle_stuff_lot
 - [ ]  mrp_production_add_middle_stuff_operations
 - [ ]  mrp_production_capacity
 - [ ]  mrp_production_editable_scheduled_products
 - [x]  mrp_production_note [OCA PR](https://github.com/OCA/manufacture/pull/34)
-- mrp_production_notes *renamed to mrp_production_note*
 - [ ]  mrp_production_project_estimated_cost
 - [ ]  mrp_production_quant_report
 - [ ]  mrp_production_real_costs
@@ -93,7 +87,6 @@ For https://github.com/OCA/manufacture
 - [ ]  procurement_plan_project
 - [ ]  procurement_purchase_forecast
 - [ ]  procurement_sale_forecast
-- procurements_plan *renamed to procurement_plan*
 
 For https://github.com/OCA/product-attribute
 - [x]  product_attribute_types [OCA PR](https://github.com/OCA/product-attribute/pull/75) by @rdeheele
@@ -189,7 +182,7 @@ For https://github.com/OCA/project-service
 
 For https://github.com/OCA/stock-logistics-warehouse
 - [ ]  stock_inventory_preparation_filters [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/58)
-- [ ]  stock _inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
+- [ ]  stock_inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
 
 # To be sorted
 
