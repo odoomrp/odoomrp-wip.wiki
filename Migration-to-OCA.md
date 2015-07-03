@@ -18,7 +18,7 @@ Push this new branch into your OCA repo fork and propose the PR.
 This page is a list of modules ready to be moved to an OCA repository.
 
 For https://github.com/OCA/crm
-- [x] crm_claim_code [OCA PR](https://github.com/OCA/crm/pull/30) *available at https://github.com/avanzosc/odoo-addons*
+- [x] **crm_claim_code** Available at [OCA](https://github.com/OCA/crm/)
 - [ ]  crm_claim_corrective
 - [ ]  crm_claim_extra_ref
 - [ ]  crm_claim_links
