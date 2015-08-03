@@ -55,7 +55,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_production_add_middle_stuff_operations
 - [ ]  mrp_production_capacity
 - [ ]  mrp_production_editable_scheduled_products
-- [x]  mrp_production_note [OCA PR](https://github.com/OCA/manufacture/pull/34)
+- [x]  **mrp_production_note** Available at [OCA](https://github.com/OCA/manufacture)
 - [ ]  mrp_production_project_estimated_cost
 - [ ]  mrp_production_quant_report
 - [ ]  mrp_production_real_costs
