@@ -96,7 +96,7 @@ For https://github.com/OCA/product-attribute
 - [ ]  product_category_in_header
 - [ ]  product_expiry_ext
 - [ ]  product_last_mrp_info
-- [ ]  product_last_price_info
+- [x]  product_last_price_info (Discarded)
 - [ ]  product_packaging_number
 - [ ]  product_packaging_through_attributes by @rdeheele
 - [ ]  product_packaging_views
@@ -119,7 +119,7 @@ For https://github.com/OCA/product-attribute
 For https://github.com/OCA/purchase-workflow
 - [ ]  purchase_homologation
 - [ ]  purchase_landed_cost
-- [ ]  purchase_last_price_info
+- [x]  **purchase_last_price_info** Available at [OCA](https://github.com/OCA/purchase-workflow/tree/8.0/purchase_last_price_info)
 - [ ]  purchase_mrp_project_link
 - [ ]  purchase_order_allowed_product
 - [ ]  purchase_order_allowed_product_template
