@@ -113,7 +113,7 @@ For https://github.com/OCA/product-attribute
 - [ ]  product_type
 - [ ]  product_uom_change_fix
 - [ ]  product_variant_default_code by @rdeheele
-- [ ]  product_variants_no_automatic_creation by @rdeheele
+- [ ]  product_variants_no_automatic_creation - Renamed to product_variant_auto_creation_selectable [OCA PR](https://github.com/OCA/product-variant/pull/11)
 - [ ]  product_variants_types by @rdeheele
 
 For https://github.com/OCA/purchase-workflow
