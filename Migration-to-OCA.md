@@ -155,7 +155,7 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_delivery_date
 - [ ]  sale_documents_comments
 - [ ]  sale_invoice_group
-- [x]  sale_last_price_info [OCA PR](https://github.com/OCA/sale-workflow/pull/169)
+- [x]  **sale_last_price_info** Available at [OCA](https://github.com/OCA/sale-workflow/tree/8.0/sale_last_price_info)
 - [ ]  sale_mrp_project_link
 - [ ]  sale_order_allowed_product
 - [ ]  sale_order_allowed_product_template
