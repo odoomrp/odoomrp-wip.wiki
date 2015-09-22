@@ -181,7 +181,7 @@ For https://github.com/OCA/project-service
 - [ ]  task_delegation_wizard *available at https://github.com/avanzosc/odoo-addons*
 
 For https://github.com/OCA/stock-logistics-warehouse
-- [ ]  stock_inventory_preparation_filters [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/58)
+- [x]  **stock_inventory_preparation_filters** Renamed to *stock_inventory_preparation_filter* and available at [OCA](https://github.com/OCA/stock-logistics-warehouse/tree/8.0/stock_inventory_preparation_filter)
 - [ ]  stock_inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
 
 # To be sorted
