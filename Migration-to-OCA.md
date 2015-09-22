@@ -166,7 +166,7 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_order_recalculate_prices
 - [ ]  sale_order_recalculate_prices_variants by @rdeheele
 - [ ]  sale_order_taxes
-- [ ]  sale_order_type [OCA PR](https://github.com/OCA/sale-workflow/pull/166) by @oihane
+- [x]  **sale_order_type** Available at [OCA](https://github.com/OCA/sale-workflow/tree/8.0/sale_order_type)
 - [ ]  sale_packaging_info
 - [ ]  sale_packaging_info_product_variants by @rdeheele
 - [ ]  sale_pricelist_rules
