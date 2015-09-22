@@ -37,7 +37,6 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_bom_version
 - [ ]  mrp_byproduct_operations
 - [ ]  mrp_final_product_lot
-- [ ]  mrp_lock_lot
 - [ ]  mrp_lot_reserve
 - [ ]  mrp_machine_relation
 - [ ]  mrp_manufacturing_order_sale_line
@@ -183,6 +182,12 @@ For https://github.com/OCA/project-service
 For https://github.com/OCA/stock-logistics-warehouse
 - [x]  **stock_inventory_preparation_filters** Renamed to *stock_inventory_preparation_filter* and available at [OCA](https://github.com/OCA/stock-logistics-warehouse/tree/8.0/stock_inventory_preparation_filter)
 - [ ]  stock_inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
+
+
+
+For https://github.com/OCA/stock-logistics-workflow
+- [ ]  stock_lock_lot [OCA PR](https://github.com/OCA/stock-logistics-workflow/pull/157/commits)
+- [ ]  mrp_lock_lot same PR as stock_lock_lot
 
 # To be sorted
 
