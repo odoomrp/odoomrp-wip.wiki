@@ -39,7 +39,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_final_product_lot
 - [ ]  mrp_lot_reserve
 - [ ]  mrp_machine_relation
-- [ ]  mrp_manufacturing_order_sale_line
+- [x]  mrp_manufacturing_order_sale_line [OCA PR](https://github.com/OCA/manufacture/pull/42)
 - [ ]  mrp_operations_extension
 - [ ]  mrp_operations_project
 - [ ]  mrp_operations_time_control
