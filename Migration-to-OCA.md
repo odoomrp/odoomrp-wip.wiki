@@ -26,15 +26,15 @@ For https://github.com/OCA/crm
 - [ ]  crm_lead_marketing_info
 
 For https://github.com/OCA/manufacture
-- [x] machine_manager [OCA PR](https://github.com/OCA/manufacture/pull/31)
+- [x]  machine_manager [OCA PR](https://github.com/OCA/manufacture/pull/31)
 - [ ]  machine_purchase
 - [ ]  machine_purchase_asset
 - [ ]  mrp_bom_by_percentage
 - [ ]  mrp_bom_catch_product_code
 - [ ]  mrp_bom_component_change
-- [x] **mrp_bom_note** Available at [OCA](https://github.com/OCA/manufacture/)
+- [x]  **mrp_bom_note** Available at [OCA](https://github.com/OCA/manufacture/)
 - [ ]  mrp_bom_through_attributes by @rdeheele
-- [ ]  mrp_bom_version
+- [x]  **mrp_bom_version** Available at [OCA](https://github.com/OCA/manufacture/)
 - [ ]  mrp_byproduct_operations
 - [ ]  mrp_final_product_lot
 - [ ]  mrp_lot_reserve
