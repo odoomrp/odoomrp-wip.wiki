@@ -181,11 +181,11 @@ For https://github.com/OCA/project-service
 For https://github.com/OCA/stock-logistics-warehouse
 - [x]  **stock_inventory_preparation_filters** Renamed to *stock_inventory_preparation_filter* and available at [OCA](https://github.com/OCA/stock-logistics-warehouse/tree/8.0/stock_inventory_preparation_filter)
 - [ ]  stock_inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
-
+- [ ]  stock_quant_merge To be done by @Numerigraphe
 
 
 For https://github.com/OCA/stock-logistics-workflow
-- [ ]  stock_lock_lot [OCA PR](https://github.com/OCA/stock-logistics-workflow/pull/157/commits)
+- [ ]  stock_lock_lot [OCA PR](https://github.com/OCA/stock-logistics-workflow/pull/157)
 - [ ]  mrp_lock_lot same PR as stock_lock_lot
 
 # To be sorted
@@ -224,7 +224,6 @@ For https://github.com/OCA/stock-logistics-workflow
 - [ ]  stock_purchase_unit
 - [ ]  stock_quant_manual_assign
 - [ ]  stock_quant_manual_assign_without_lock_lot
-- [ ]  stock_quant_merge
 - [ ]  stock_quant_packages_moving_wizard
 - [ ]  stock_quant_reservation_status
 - [ ]  stock_quants_shortcuts
