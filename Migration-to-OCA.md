@@ -182,6 +182,7 @@ For https://github.com/OCA/stock-logistics-warehouse
 - [x]  **stock_inventory_preparation_filters** Renamed to *stock_inventory_preparation_filter* and available at [OCA](https://github.com/OCA/stock-logistics-warehouse/tree/8.0/stock_inventory_preparation_filter)
 - [ ]  stock_inventory_import [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/56)
 - [ ]  stock_quant_merge [OCA PR](https://github.com/OCA/stock-logistics-warehouse/pull/94)
+- [X]  **stock_quant_manual_assign** Available at [OCA](https://github.com/OCA/stock-logistics-warehouse/tree/8.0/stock_quant_manual_assign)
 
 
 For https://github.com/OCA/stock-logistics-workflow
@@ -222,7 +223,6 @@ For https://github.com/OCA/stock-logistics-workflow
 - [ ]  stock_picking_wave_management
 - [ ]  stock_picking_wave_package_info
 - [ ]  stock_purchase_unit
-- [ ]  stock_quant_manual_assign
 - [ ]  stock_quant_manual_assign_without_lock_lot
 - [ ]  stock_quant_packages_moving_wizard
 - [ ]  stock_quant_reservation_status
