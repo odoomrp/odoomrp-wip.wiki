@@ -138,12 +138,12 @@ For https://github.com/OCA/purchase-workflow
 - [ ]  purchase_stock_quant_shortcut
 
 For https://github.com/OCA/manufacture
-- [ ]  quality_control
+- [X]  **quality_control** Available at [OCA](https://github.com/OCA/manufacture/tree/8.0/quality_control)
 - [ ]  quality_control_between_dates
 - [ ]  quality_control_claim
 - [ ]  quality_control_force_valid
 - [ ]  quality_control_hr
-- [ ]  quality_control_mrp
+- [ ]  quality_control_mrp [OCA PR](https://github.com/OCA/manufacture/pull/45)
 - [ ]  quality_control_mrp_operations
 - [ ]  quality_control_samples
 - [ ]  quality_control_stock
