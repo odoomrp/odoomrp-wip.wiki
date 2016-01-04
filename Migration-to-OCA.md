@@ -9,7 +9,7 @@ git fetch odoomrp-wip
 git checkout odoomrp-wip/8.0 -b my_working_branch
 module=product_attribute_types
 git filter-branch --subdirectory-filter $module # (This keeps and rewrites the history only for the selected folder.)
-git filter-branch -f --tree-filter "mkdir -v $module ; git mv -k * $module" HEAD
+git filter-branch -f --tree-filter "mkdir -pv $module ; git mv -k * $module" HEAD
 git rebase 8.0
 </pre>
 Push this new branch into your OCA repo fork and propose the PR.
