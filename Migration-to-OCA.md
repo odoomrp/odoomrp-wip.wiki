@@ -55,7 +55,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_production_capacity
 - [ ]  mrp_production_editable_scheduled_products
 - [x]  **mrp_production_note** Available at [OCA](https://github.com/OCA/manufacture)
-- [x]  mrp_production_project_estimated_cost Renamed to mrp_production_estimated_cost and vailable at [OCA](https://github.com/OCA/manufacture) 
+- [x]  mrp_production_project_estimated_cost Renamed to mrp_production_estimated_cost and available at [OCA](https://github.com/OCA/manufacture) 
 - [ ]  mrp_production_quant_report
 - [ ]  mrp_production_real_costs
 - [ ]  mrp_production_sale_info
@@ -63,7 +63,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_product_variants by @rdeheele
 - [ ]  mrp_product_variants_operations by @rdeheele
 - [ ]  mrp_product_variants_types by @rdeheele
-- [x]  mrp_project_link Available at [OCA](https://github.com/OCA/manufacture) renamed to mrp_project
+- [x]  mrp_project_link Renamed to mrp_project and available at [OCA](https://github.com/OCA/manufacture)
 - [ ]  mrp_repair_analytic
 - [ ]  mrp_stock_info
 - [ ]  mrp_stock_location_route_fix
