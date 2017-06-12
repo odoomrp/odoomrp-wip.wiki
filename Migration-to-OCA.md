@@ -57,7 +57,7 @@ For https://github.com/OCA/manufacture
 - [x]  **mrp_production_note** Available at [OCA](https://github.com/OCA/manufacture)
 - [x]  mrp_production_project_estimated_cost Renamed to mrp_production_estimated_cost and available at [OCA](https://github.com/OCA/manufacture) 
 - [ ]  mrp_production_quant_report
-- [ ]  mrp_production_real_costs
+- [x]  mrp_production_real_costs Renamed to mrp_production_real_cost and available at [OCA](https://github.com/OCA/manufacture) 
 - [ ]  mrp_production_sale_info
 - [ ]  mrp_production_traceability
 - [ ]  mrp_product_variants by @rdeheele
