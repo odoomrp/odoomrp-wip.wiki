@@ -88,7 +88,7 @@ For https://github.com/OCA/manufacture
 - [ ]  procurement_sale_forecast
 
 For https://github.com/OCA/product-attribute
-- [x]  product_attribute_types [OCA PR](https://github.com/OCA/product-attribute/pull/75) by @rdeheele
+- [x]  product_attribute_types [OCA PR](https://github.com/OCA/product-attribute/pull/75) by @rdeheele renamed to product_attribute_multi_type
 - [ ]  product_attribute_types_views by @rdeheele
 - [ ]  product_attribute_value_combination_conditions
 - [ ]  product_attribute_views by @rdeheele
