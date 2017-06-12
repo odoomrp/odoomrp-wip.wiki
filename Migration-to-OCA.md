@@ -63,7 +63,7 @@ For https://github.com/OCA/manufacture
 - [ ]  mrp_product_variants by @rdeheele
 - [ ]  mrp_product_variants_operations by @rdeheele
 - [ ]  mrp_product_variants_types by @rdeheele
-- [ ]  mrp_project_link
+- [x]  mrp_project_link Available at [OCA](https://github.com/OCA/manufacture) renamed to mrp_project
 - [ ]  mrp_repair_analytic
 - [ ]  mrp_stock_info
 - [ ]  mrp_stock_location_route_fix
