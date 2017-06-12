@@ -176,6 +176,9 @@ For https://github.com/OCA/sale-workflow
 - [ ]  sale_taxes_breakdown
 - [ ]  sale_uos_price
 
+For https://github.com/OCA/product-variant
+- [ ] product_variant_cost Renamed to product_variant_cost_price available at [OCA](https://github.com/OCA/product-variant/tree/8.0/product_variant_cost_price)
+
 For https://github.com/OCA/project-service
 - [ ]  task_delegation_wizard *available at https://github.com/avanzosc/odoo-addons*
 
