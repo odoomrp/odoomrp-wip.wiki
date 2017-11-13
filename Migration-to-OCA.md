@@ -146,7 +146,7 @@ For https://github.com/OCA/manufacture
 - [ ]  quality_control_hr
 - [ ]  quality_control_mrp [OCA PR](https://github.com/OCA/manufacture/pull/45)
 - [ ]  quality_control_mrp_operations
-- [ ]  quality_control_samples
+- [X]  **quality_control_samples** [OCA PR](https://github.com/OCA/manufacture/pull/236)
 - [X]  **quality_control_stock** Available at [OCA](https://github.com/OCA/manufacture/tree/8.0/quality_control_stock)
 - [ ]  quality_control_tolerance
 
